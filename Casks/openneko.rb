@@ -1,23 +1,23 @@
 cask "openneko" do
-  version "7.7.0"
+  version "7.8.0"
 
   on_macos do
     on_arm do
-      sha256 "686f9d99f12662f40efbb25361982863a4936e4766c2abb420f0d7cbe29ce1cd"
+      sha256 "32ee34faa477f684da4e4dfc4a325cc0051b8b33d8464c8ba72bc2435a31e7ed"
       url "https://github.com/open-neko/openneko/releases/download/v#{version}/openneko-native_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a8aba3e7c08c30acadce7e9f339876effede27a26c990be40d14c5b8cfad9493"
+      sha256 "ab0200785cb0dc679c36c87461a7b256afb9e0a730d8d1b902d9b27e2e0e367d"
       url "https://github.com/open-neko/openneko/releases/download/v#{version}/openneko-native_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "69ba74f327bd20cb6c6248d02309feecdb1e446c53953405a03bbd79ebd8e3fd"
+      sha256 "46b7f2eb6bfe2f752233f533c6fa4cec69004c15053ffcfc2762a9b7af2341be"
       url "https://github.com/open-neko/openneko/releases/download/v#{version}/openneko-native_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5731929b9450d8ffa0be5d861a0a2052b1aca55c53e56c52be4e3471bb54b11c"
+      sha256 "1b962487707cb1290a6b86a4593f7fbbf89336bd35b199351f613879c7881b61"
       url "https://github.com/open-neko/openneko/releases/download/v#{version}/openneko-native_#{version}_linux_amd64.tar.gz"
     end
   end
